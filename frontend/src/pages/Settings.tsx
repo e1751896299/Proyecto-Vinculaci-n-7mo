@@ -1,0 +1,2 @@
+import {Info,SlidersHorizontal} from 'lucide-react'
+export function Settings(){return <div className="page modulepage"><small className="eyebrow">PREFERENCIAS</small><h1>Configuración</h1><p>Espacio visual preliminar para futuras preferencias del sistema.</p><article className="panel setting"><SlidersHorizontal/><div><h2>Opciones de configuración</h2><p>Las preferencias se definirán después del levantamiento de requisitos.</p></div><small><Info/> Esta sección no guarda cambios.</small></article></div>}

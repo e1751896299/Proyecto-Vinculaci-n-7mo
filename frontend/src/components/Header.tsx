@@ -1,0 +1,4 @@
+import {Bell,Menu,Search} from 'lucide-react'
+import {useLocation} from 'react-router-dom'
+const titles:Record<string,string>={'/':'Resumen','/productos':'Productos e inventario','/compras':'Compras','/ventas':'Ventas','/informes':'Informes','/negocio':'Mi negocio','/perfil':'Mi perfil'}
+export function Header({onMenu}:{onMenu:()=>void}){const {pathname}=useLocation();return <header className="topbar"><button className="menubtn" onClick={onMenu} aria-label="Abrir menú"><Menu/></button><div className="crumb">Cuenta Clara <span>/</span> <b>{titles[pathname]||'Resumen'}</b></div><div className="topright"><span className="demo">● &nbsp;Datos ficticios</span><Search className="search"/><Bell/><div className="avatar">MP</div><span className="admin">María Pérez<small>Cuenta de muestra</small></span></div></header>}
